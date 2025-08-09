@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virginie Style - Vêtements à domicile dans le Dunkerquois</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Virginie Style</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="catalogue.html" class="nav-link active">Catalogue</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="a-propos.html" class="nav-link active">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Section Accueil -->
+        <section id="accueil" class="section accueil active">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2 class="hero-title">Bienvenue chez Virginie Style</h2>
+                        <p class="hero-subtitle">Votre boutique de mode à domicile dans le Dunkerquois</p>
+                        <p class="hero-description">
+                            Découvrez notre collection de vêtements tendance pour femme, homme et nos accessoires. 
+                            Service de livraison à domicile dans tout le Dunkerquois.
+                        </p>
+                      <a href="catalogue.html" class="btn-primary">
+                     <i class="fas fa-shopping-bag"></i>
+                      Voir le catalogue
+                    </a>
+
+                        <a href="tel:+33658620301" class="btn-call">
+                            <i class="fas fa-phone"></i>
+                            Appeler maintenant
+                        </a>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://cache.marieclaire.fr/data/photo/w1536_ci/5e/portant-coudre-vetements-ecologie1.webp" alt="Collection Virginie Style" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Catalogue -->
+        <section id="catalogue" class="section catalogue">
+            <div class="container">
+                <h2 class="section-title">Notre Catalogue</h2>
+                <div class="catalogue-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="femme">Femme</button>
+                    <button class="filter-btn" data-filter="homme">Homme</button>
+                    <button class="filter-btn" data-filter="accessoires">Accessoires</button>
+                </div>
+                <div class="products-grid">
+                    <!-- Produits Femme -->
+                    <div class="product-card" data-category="femme">
+                        <img src="https://images.pexels.com/photos/794062/pexels-photo-794062.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Robe élégante" loading="lazy">
+                        <div class="product-info">
+                            <h3>Robe Élégante</h3>
+                            <p>Parfaite pour vos soirées</p>
+                            <span class="price">49,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Robe Élégante')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="femme">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Pull en cachemire" loading="lazy">
+                        <div class="product-info">
+                            <h3>Pull Cachemire</h3>
+                            <p>Douceur et confort</p>
+                            <span class="price">65,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Pull Cachemire')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="femme">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Blouse moderne" loading="lazy">
+                        <div class="product-info">
+                            <h3>Blouse Moderne</h3>
+                            <p>Élégance au quotidien</p>
+                            <span class="price">39,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Blouse Moderne')">Commander</button>
+                        </div>
+                    </div>
+
+                    <!-- Produits Homme -->
+                    <div class="product-card" data-category="homme">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chemise casual" loading="lazy">
+                        <div class="product-info">
+                            <h3>Chemise Casual</h3>
+                            <p>Style décontracté</p>
+                            <span class="price">45,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Chemise Casual')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="homme">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Polo classique" loading="lazy">
+                        <div class="product-info">
+                            <h3>Polo Classique</h3>
+                            <p>Intemporel et élégant</p>
+                            <span class="price">35,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Polo Classique')">Commander</button>
+                        </div>
+                    </div>
+
+                    <!-- Accessoires -->
+                    <div class="product-card" data-category="accessoires">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sac à main" loading="lazy">
+                        <div class="product-info">
+                            <h3>Sac à Main</h3>
+                            <p>Accessoire indispensable</p>
+                            <span class="price">55,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Sac à Main')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="accessoires">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Écharpe en soie" loading="lazy">
+                        <div class="product-info">
+                            <h3>Écharpe Soie</h3>
+                            <p>Raffinement et douceur</p>
+                            <span class="price">29,90€</span>
+                            <button class="btn-order" onclick="openOrderForm('Écharpe Soie')">Commander</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="a-propos" class="section a-propos">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">À propos de Virginie Style</h2>
+                        <div class="about-story">
+                            <h3>Mon Histoire</h3>
+                            <p>
+                                Passionnée de mode depuis toujours, j'ai créé Virginie Style pour vous offrir 
+                                une expérience shopping unique à domicile. Forte de plusieurs années d'expérience 
+                                dans le prêt-à-porter, je sélectionne avec soin chaque pièce de ma collection.
+                            </p>
+                            <p>
+                                Ma mission : vous faire découvrir des vêtements de qualité qui vous ressemblent, 
+                                dans le confort de votre foyer. Que vous recherchiez une tenue décontractée 
+                                ou une robe d'exception, je suis là pour vous conseiller.
+                            </p>
+                        </div>
+                        <div class="services">
+                            <h3>Mes Services</h3>
+                            <ul class="services-list">
+                                <li><i class="fas fa-truck"></i> Livraison gratuite dans le Dunkerquois</li>
+                                <li><i class="fas fa-phone"></i> Conseils personnalisés par téléphone</li>
+                                <li><i class="fas fa-exchange-alt"></i> Échange possible sous 7 jours</li>
+                                <li><i class="fas fa-heart"></i> Sélection personnalisée selon vos goûts</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Virginie Style" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Contactez-moi</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Adresse</h3>
+                                <p>7 rue des Cerisiers<br>59630 Bourbourg, France</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Téléphone</h3>
+                                <a href="tel:+33658620301">+(33) 6 58 62 03 01</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <h3>Zone de livraison</h3>
+                                <p>Tout le Dunkerquois</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <h3>Envoyez-moi un message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Carte Google Maps -->
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2526.1234567890123!2d2.1987654321098765!3d50.95123456789012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47dcb1234567890a%3A0x1234567890abcdef!2s7%20Rue%20des%20Cerisiers%2C%2059630%20Bourbourg%2C%20France!5e0!3m2!1sfr!2sfr!4v1234567890123!5m2!1sfr!2sfr"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Commande -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Commander <span id="productName"></span></h3>
+            <form class="order-form" id="orderForm">
+                <div class="form-group">
+                    <input type="text" id="orderName" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="orderPhone" placeholder="Votre téléphone" required>
+                </div>
+                <div class="form-group">
+                    <select id="orderSize" required>
+                        <option value="">Choisir la taille</option>
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="orderMessage" placeholder="Message complémentaire (optionnel)" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Confirmer la commande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Virginie Style</h4>
+                    <p>Votre boutique de mode à domicile dans le Dunkerquois</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> +(33) 6 58 62 03 01</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bourbourg, France</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <p>Livraison gratuite Dunkerquois</p>
+                    <p>Conseils personnalisés</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Virginie Style. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

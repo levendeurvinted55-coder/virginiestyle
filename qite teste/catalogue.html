@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue - Virginie Style</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>Virginie Style</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="catalogue.html" class="nav-link active">Catalogue</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="a-propos.html" class="nav-link active">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link active">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <section class="catalogue">
+            <div class="container">
+                <h2 class="section-title">Notre Catalogue</h2>
+                <div class="catalogue-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="femme">Femme</button>
+                    <button class="filter-btn" data-filter="homme">Homme</button>
+                    <button class="filter-btn" data-filter="accessoires">Accessoires</button>
+                </div>
+                <div class="products-grid">
+                    <!-- Produits Femme -->
+                    <div class="product-card" data-category="femme">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Robe élégante" loading="lazy">
+                        <div class="product-info">
+                            <h3>Robe Élégante</h3>
+                            <p>Parfaite pour vos soirées</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Robe Élégante')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="femme">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Pull en cachemire" loading="lazy">
+                        <div class="product-info">
+                            <h3>Pull Cachemire</h3>
+                            <p>Douceur et confort</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Pull Cachemire')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="femme">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Blouse moderne" loading="lazy">
+                        <div class="product-info">
+                            <h3>Blouse Moderne</h3>
+                            <p>Élégance au quotidien</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Blouse Moderne')">Commander</button>
+                        </div>
+                    </div>
+
+                    <!-- Produits Homme -->
+                    <div class="product-card" data-category="homme">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Chemise casual" loading="lazy">
+                        <div class="product-info">
+                            <h3>Chemise Casual</h3>
+                            <p>Style décontracté</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Chemise Casual')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="homme">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Polo classique" loading="lazy">
+                        <div class="product-info">
+                            <h3>Polo Classique</h3>
+                            <p>Intemporel et élégant</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Polo Classique')">Commander</button>
+                        </div>
+                    </div>
+
+                    <!-- Accessoires -->
+                    <div class="product-card" data-category="accessoires">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Sac à main" loading="lazy">
+                        <div class="product-info">
+                            <h3>Sac à Main</h3>
+                            <p>Accessoire indispensable</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Sac à Main')">Commander</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="accessoires">
+                        <img src="https://media.istockphoto.com/id/1407160246/fr/vectoriel/ic%C3%B4ne-du-triangle-de-danger.jpg?s=2048x2048&w=is&k=20&c=YdSR_aU49pfXm99BsoXvd1o-4oHMUeVd1ML3kd2P31E=" alt="Écharpe en soie" loading="lazy">
+                        <div class="product-info">
+                            <h3>Écharpe Soie</h3>
+                            <p>Raffinement et douceur</p>
+                            <span class="price">1,00€</span>
+                            <button class="btn-order" onclick="openOrderForm('Écharpe Soie')">Commander</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Commande -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Commander <span id="productName"></span></h3>
+            <form class="order-form" id="orderForm">
+                <div class="form-group">
+                    <input type="text" id="orderName" placeholder="Votre nom" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="orderPhone" placeholder="Votre téléphone" required>
+                </div>
+                <div class="form-group">
+                    <select id="orderSize" required>
+                        <option value="">Choisir la taille</option>
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea id="orderMessage" placeholder="Message complémentaire (optionnel)" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Confirmer la commande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Virginie Style</h4>
+                    <p>Votre boutique de mode à domicile dans le Dunkerquois</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> +(33) 6 58 62 03 01</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bourbourg, France</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <p>Livraison gratuite Dunkerquois</p>
+                    <p>Conseils personnalisés</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Virginie Style. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
